@@ -50,7 +50,7 @@ Rainfall-Regression-ML/
 │
 ├── rainfall_amount_prediction_app.py
 ├── rainfall_regression_model.joblib
-├── requirements_rainfall_regression.txt
+├── requirements.txt
 ├── README.md
 └── Weather_Data_BD.csv
 ```
